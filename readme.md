@@ -25,8 +25,8 @@
 
 ### About Me
 
-- Backend Developer | Spring Boot - Express.js - Postgresql
-- ICPC Asia Dhaka Regional Finalist (2024, 2025) with **UITS_ACES**
+I enjoy to write 𝗝𝗮𝘃𝗮, build backend systems, solve problems, and occasionally argue with the compiler. Usually, 𝗜 𝘄𝗶𝗻.
+Comfortable with 𝗦𝗽𝗿𝗶𝗻𝗴 𝗕𝗼𝗼𝘁, 𝗘𝘅𝗽𝗿𝗲𝘀𝘀.𝗷𝘀, databases, and turning ideas into working software.
 
 ---
 
@@ -62,22 +62,14 @@
 
 ---
 
-### Currently
-
-Brushing up my backend developing skill on **Spring Boot, Spring Security** framework and looking for an opportunity.
-
 ---
 
 ### Competitive Programming
 
+- ICPC Asia Dhaka Regional Finalist — 2024, 2025 (Team **UITS_ACES**)
+- Competed in 6 Inter-University Programming Contests (IUT, KUET, UIU, AUST, UU, IUT)
 - Codeforces: [chatok.jr](https://codeforces.com/profile/chatok.jr) Pupil (Max 1389) — 600+ solved
 - CodeChef: [chatok_junior](https://www.codechef.com/users/chatok_junior) 3★ (Max 1724)
-- ICPC Asia Dhaka Regional Finalist — 2024, 2025 (Team **UITS_ACES**)
 - Champion — UITS Hackify Fest Programming Contest 2025, Intra University Programming Contest 2025
-- Competed in 6 Inter-University Programming Contests (IUT, KUET, UIU, AUST, UU, IUT)
 
 ---
-
-<p align="center">
-  Reach me at <a href="mailto:md.sakib.hos3n@gmail.com">md.sakib.hos3n@gmail.com</a>
-</p>

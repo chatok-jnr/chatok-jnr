@@ -1,5 +1,5 @@
 <h3 align="center">Hi there, I'm</h3>
-<h1 align="center">Md. Sakib Hosen AKA Chatok Junior</h1> 
+<h1 align="center">Chatok Junior</h1> 
 <h3 align="center">Java Backend Engineer | ICPC Regionalist '24, '25</h3>
 
 <p align="center">

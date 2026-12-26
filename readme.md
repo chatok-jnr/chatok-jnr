@@ -1,75 +1,21 @@
-<h3 align="center">Hi there, I'm</h3>
-<h1 align="center">Chatok Junior</h1> 
-<h3 align="center">Java Backend Engineer | ICPC Regionalist '24, '25</h3>
+<h1 align="center">Chatok Junior</h1>
+<p align="center">Java Backend Engineer | ICPC Regionalist '24, '25</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Working+with;Spring+Boot(Java);PostgreSQL+%2f+MySql+%2f+MongoDb;Competitive+Programmer+%40+ICPC" alt="Typing SVG" />
+  <a href="https://iamchatokjunior.netlify.app">Portfolio</a> ·
+  <a href="https://linkedin.com/in/chatok-junior">LinkedIn</a> ·
+  <a href="mailto:md.sakib.hos3n@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <a href="https://iamchatokjunior.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/chatok-junior">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:md.sakib.hos3n@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/chatok-jnr">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-### About Me
-
-I enjoy to write 𝗝𝗮𝘃𝗮, build backend systems, solve problems, and occasionally argue with the compiler. Usually, 𝗜 𝘄𝗶𝗻.
-Comfortable with 𝗦𝗽𝗿𝗶𝗻𝗴 𝗕𝗼𝗼𝘁, 𝗘𝘅𝗽𝗿𝗲𝘀𝘀.𝗷𝘀, databases, and turning ideas into working software.
-
----
+I enjoy writing Java, building backend systems and solving problems. Occasionally I argue with the compiler. Usually, I win.
 
 ### Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
-</p>
-
----
-
----
+- **Backend:** Java, Spring Boot, Spring Security, Node.js, Express.js, NestJS
+- **Database:** PostgreSQL, MySQL, MongoDB, Hibernate, Prisma
+- **Tools:** Docker, Git, Linux, Postman
 
 ### Competitive Programming
-
-- ICPC Asia Dhaka Regional Finalist — 2024, 2025 (Team **UITS_ACES**)
-- Competed in 6 Inter-University Programming Contests (IUT, KUET, UIU, AUST, UU, IUT)
-- Codeforces: [chatok.jr](https://codeforces.com/profile/chatok.jr) Pupil (Max 1389) — 600+ solved
-- CodeChef: [chatok_junior](https://www.codechef.com/users/chatok_junior) 3★ (Max 1724)
-- Champion — UITS Hackify Fest Programming Contest 2025, Intra University Programming Contest 2025
-
----
+- ICPC Asia Dhaka Regional Finalist, 2024 and 2025 (Team **UITS_ACES**)
+- [Codeforces](https://codeforces.com/profile/chatok.jr): Pupil (max 1389), 600+ solved
+- [CodeChef](https://www.codechef.com/users/chatok_junior): 3★ (max 1724)
+- Champion, UITS Hackify Fest 2025 and Intra University Programming Contest 2025
